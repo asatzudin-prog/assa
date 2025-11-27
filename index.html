@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran SMK Kartanegara Kota Kediri - Website Resmi</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Link ke file CSS terpisah -->
+    <style>
+        /* CSS inline untuk styling dasar, bisa dipindah ke styles.css */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #0056b3;
+            padding: 10px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            background-image: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80'); /* Gambar background di belakang teks hero: siswa vokasi atau sekolah */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5); /* Overlay gelap untuk readability teks */
+            z-index: 1;
+        }
+        .hero h1, .hero p {
+            position: relative;
+            z-index: 2;
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .content {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80'); /* Gambar background pendaftaran: siswa vokasi atau sekolah */
+            background-size: cover;
+            background-position: center;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            color: white; /* Teks putih untuk kontras */
+            position: relative;
+        }
+        .content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 123, 255, 0.7); /* Overlay biru transparan untuk readability */
+            border-radius: 8px;
+            z-index: 1;
+        }
+        .content > * {
+            position: relative;
+            z-index: 2; /* Pastikan konten di atas overlay */
+        }
+        .form-section {
+            margin-top: 30px;
+        }
+        form {
+            display: grid;
+            gap: 15px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #28a745;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+            .hero h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SMK Kartanegara Kota Kediri</h1>
+        <p>Sekolah Menengah Kejuruan Terdepan di Kota Kediri</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#pendaftaran">Pendaftaran</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+    
+    <section class="hero">
+        <h1>Pendaftaran Siswa Baru SMK Kartanegara Kota Kediri</h1>
+        <p>Daftar sekarang untuk masa depan cerah di dunia vokasi!</p>
+    </section>
+    
+    <section class="content" id="pendaftaran">
+        <h2>Tentang Pendaftaran</h2>
+        <p>SMK Kartanegara Kota Kediri menyediakan program pendidikan vokasi berkualitas dengan berbagai jurusan unggulan. Pendaftaran dibuka setiap tahun ajaran baru.</p>
+        
+        <h3>Jurusan yang Ditawarkan</h3>
+        <ul>
+            <li><strong>TKJ (Teknik Komputer dan Jaringan)</strong>: Belajar jaringan komputer, pemrograman, dan teknologi informasi.</li>
+            <li><strong>TPM (Teknik Pengelasan dan Manufaktur)</strong>: Fokus pada teknik pengelasan, fabrikasi, dan manufaktur logam.</li>
+            <li><strong>TBSM (Teknik dan Bisnis Sepeda Motor)</strong>: Pelatihan perbaikan sepeda motor, bisnis otomotif, dan manajemen.</li>
+            <li><strong>TKRO (Teknik Kendaraan Ringan Otomotif)</strong>: Teknik perawatan dan perbaikan kendaraan ringan seperti mobil.</li>
+        </ul>
+        
+        <h3>Persyaratan Pendaftaran</h3>
+        <ul>
+            <li>Usia minimal 15 tahun</li>
+            <li>Ijazah SMP atau sederajat</li>
+            <li>Nilai rapor minimal 7.0</li>
+            <li>Foto 4x6 sebanyak 2 lembar</li>
+            <li>Biaya pendaftaran: Rp 2.500.000</li>
+        </ul>
+        
+        <div class="form-section">
+            <h3>Formulir Pendaftaran</h3>
+            <form id="registrationForm">
+                <label for="nama">Nama Lengkap:</label>
+                <input type="text" id="nama" name="nama" required>
+                
+                <label for="ttl">Tempat, Tanggal Lahir:</label>
+                <input type="text" id="ttl" name="ttl" required>
+                
+                <label for="alamat">Alamat:</label>
+                <textarea id="alamat" name="alamat" rows="3" required></textarea>
+                
+                <label for="telepon">Nomor Telepon:</label>
+                <input type="tel" id="telepon" name="telepon" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="jurusan">Pilih Jurusan:</label>
+                <select id="jurusan" name="jurusan" required>
+                    <option value="">-- Pilih Jurusan --</option>
+                    <option value="tkj">TKJ (Teknik Komputer dan Jaringan)</option>
+                    <option value="tpm">TPM (Teknik Pengelasan dan Manufaktur)</option>
+                    <option value="tbsm">TBSM (Teknik dan Bisnis Sepeda Motor)</option>
+                    <option value="tkro">TKRO (Teknik Kendaraan Ringan Otomotif)</option>
+                </select>
+                
+                <label for="nilai">Nilai Rapor Terakhir:</label>
+                <input type="number" id="nilai" name="nilai" min="0" max="10" step="0.1" required>
+                
+                <button type="submit">Daftar Sekarang</button>
+            </form>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 SMK Kartanegara Kota Kediri. Semua Hak Dilindungi.</p>
+        <p>Alamat: Jl. Kartini No. 45, Kota Kediri, Jawa Timur | Telepon: (0354) 123456 | Email: info@smkkartanegara.sch.id</p>
+    </footer>
+    
+    <script>
+        // JavaScript sederhana untuk validasi formulir
+        document.getElementById('registrationForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            alert('Pendaftaran berhasil! Kami akan menghubungi Anda segera.');
+            // Di website nyata, kirim data ke server
+        });
+    </script>
+</body>
+</html>
